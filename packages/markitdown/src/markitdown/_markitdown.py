@@ -70,6 +70,7 @@ def _load_plugins() -> Union[None, List[Any]]:
     # Skip if we've already loaded plugins
     if _plugins is not None:
         return _plugins
+# minor polish
 
     # Load plugins
     _plugins = []
