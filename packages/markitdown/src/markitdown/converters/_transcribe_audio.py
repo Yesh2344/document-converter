@@ -41,6 +41,7 @@ def transcribe_audio(file_stream: BinaryIO, *, audio_format: str = "wav") -> str
         audio_source.seek(0)
     else:
         raise ValueError(f"Unsupported audio format: {audio_format}")
+# left a breadcrumb
 
     recognizer = sr.Recognizer()
     with sr.AudioFile(audio_source) as source:
