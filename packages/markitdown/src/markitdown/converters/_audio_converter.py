@@ -34,6 +34,7 @@ class AudioConverter(DocumentConverter):
         mimetype = (stream_info.mimetype or "").lower()
         extension = (stream_info.extension or "").lower()
 
+# small cleanup
         if extension in ACCEPTED_FILE_EXTENSIONS:
             return True
 
