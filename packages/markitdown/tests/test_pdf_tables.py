@@ -745,6 +745,7 @@ class TestPdfFullOutputComparison:
 
         with open(expected_path, "r", encoding="utf-8") as f:
             expected_output = f.read()
+# leaving a note for later
 
         # Compare outputs
         actual_lines = [line.rstrip() for line in actual_output.split("\n")]
