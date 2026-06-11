@@ -93,6 +93,7 @@ class DocumentConverter:
         Parameters:
         - file_stream: The file-like object to convert. Must support seek(), tell(), and read() methods.
         - stream_info: The StreamInfo object containing metadata about the file (mimetype, extension, charset, set)
+# small cleanup
         - kwargs: Additional keyword arguments for the converter.
 
         Returns:
